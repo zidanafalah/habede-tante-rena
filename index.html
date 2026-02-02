@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulang Tahun Tante Rena</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Audio Background -->
+    <audio id="bgMusic" loop>
+        <source src="Jamrud - Selamat Ulang Tahun (lyrics).mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Envelope Container -->
+    <div class="envelope-container" id="envelopeContainer">
+        <div class="envelope">
+            <div class="envelope-front">
+                <div class="envelope-title">Happy Birthday</div>
+                <button class="open-btn" id="openBtn">Buka Surat</button>
+            </div>
+            <div class="envelope-back"></div>
+            <div class="envelope-letter">
+                <p>Dear Tante Rena...</p>
+                <p>Selamat Ulang Tahun! 🎉</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent" style="display: none;">
+        <div class="confetti-container" id="confetti"></div>
+        
+        <div class="content-wrapper">
+            <div class="hbd-text">
+                <h1 class="title-hbd">Happy Birthday</h1>
+                <h2 class="subtitle-hbd">Tante Rena</h2>
+                <div class="decorative-line"></div>
+            </div>
+
+            <div class="photos-container">
+                <div class="photo-frame photo-1">
+                    <img src="rena1.jpg" alt="Foto 1">
+                    <div class="photo-overlay"></div>
+                </div>
+                <div class="photo-frame photo-2">
+                    <img src="rena2.jpg" alt="Foto 2">
+                    <div class="photo-overlay"></div>
+                </div>
+            </div>
+
+            <div class="message-box">
+                <p>Semoga hari istimewamu penuh dengan kebahagiaan, tawa, dan momen berharga bersama orang-orang terdekatmu Tante. 💝</p>
+                <p>Terima kasih telah menjadi bagian dari rose garden. Panjang umur dan sehat selalu Tante! 🎂✨</p>
+            </div>
+
+            <div class="gifts-container">
+                <div class="gift-box">
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow"></div>
+                </div>
+                <div class="gift-box">
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow"></div>
+                </div>
+                <div class="gift-box">
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow"></div>
+                </div>
+            </div>
+
+            <div class="balloons">
+                <div class="balloon balloon-1"></div>
+                <div class="balloon balloon-2"></div>
+                <div class="balloon balloon-3"></div>
+                <div class="balloon balloon-4"></div>
+                <div class="balloon balloon-5"></div>
+                <div class="balloon balloon-6"></div>
+                <div class="balloon balloon-7"></div>
+                <div class="balloon balloon-8"></div>
+                <div class="balloon balloon-9"></div>
+                <div class="balloon balloon-10"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

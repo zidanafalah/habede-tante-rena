@@ -1,0 +1,15 @@
+{
+  "name": "ultah-tante-rena",
+  "version": "1.0.0",
+  "description": "Live Server untuk Ulang Tahun Tante Rena",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080"
+  },
+  "keywords": ["birthday", "live-server"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
